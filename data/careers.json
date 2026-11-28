@@ -1,0 +1,1571 @@
+{
+  "generated_at": "2026-11-28T10:13:20.651824+00:00",
+  "as_of_date": "2026-11-28",
+  "total": 68,
+  "careers": [
+    {
+      "career": "Surgeon",
+      "domain": "Healthcare",
+      "automation_risk": 1,
+      "income_stability": 10,
+      "barrier_to_entry": 10,
+      "judgment_requirement": 10,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Surgical Robotics Lead",
+        "Chief of Surgery",
+        "Medical Device Advisor"
+      ],
+      "top_skills": [
+        "Operative Precision",
+        "Crisis Judgment",
+        "Medical Licensing"
+      ],
+      "human_edge": "Extreme stakes, anatomy, and physical skill resist automation.",
+      "crs": 29,
+      "category": "Highly Resilient",
+      "rank": 1
+    },
+    {
+      "career": "Judge",
+      "domain": "Finance & Law",
+      "automation_risk": 1,
+      "income_stability": 10,
+      "barrier_to_entry": 10,
+      "judgment_requirement": 10,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Arbitrator",
+        "Constitutional Law Scholar",
+        "Regulatory Board Chair"
+      ],
+      "top_skills": [
+        "Jurisprudence",
+        "Ethical Reasoning",
+        "Evidence Weighing"
+      ],
+      "human_edge": "Constitutional authority and moral judgment stay strictly human.",
+      "crs": 29,
+      "category": "Highly Resilient",
+      "rank": 2
+    },
+    {
+      "career": "Doctor",
+      "domain": "Healthcare",
+      "automation_risk": 2,
+      "income_stability": 10,
+      "barrier_to_entry": 10,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Surgeon",
+        "Public Health Director",
+        "Clinical AI Lead"
+      ],
+      "top_skills": [
+        "Clinical Diagnostics",
+        "Patient Trust",
+        "Medical Ethics"
+      ],
+      "human_edge": "Bodily care, licensing, and life-critical decisions stay human-anchored.",
+      "crs": 27,
+      "category": "Highly Resilient",
+      "rank": 3
+    },
+    {
+      "career": "Patent Attorney",
+      "domain": "Finance & Law",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 10,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "IP Strategy Director",
+        "Corporate Lawyer",
+        "Deep-Tech Advisor"
+      ],
+      "top_skills": [
+        "STEM Background",
+        "Patent Prosecution",
+        "Litigation Strategy"
+      ],
+      "human_edge": "Dual technical + legal bar barrier is deeply defensible.",
+      "crs": 26,
+      "category": "Highly Resilient",
+      "rank": 4
+    },
+    {
+      "career": "Public Health Director",
+      "domain": "Healthcare",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Policy Researcher",
+        "Hospital Operations VP",
+        "Epidemiology Lead"
+      ],
+      "top_skills": [
+        "Crisis Response",
+        "Epidemiology",
+        "Public Communication"
+      ],
+      "human_edge": "Public trust and cross-agency crisis leadership cannot be automated.",
+      "crs": 25,
+      "category": "Highly Resilient",
+      "rank": 5
+    },
+    {
+      "career": "Forensic Auditor",
+      "domain": "Finance & Law",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Compliance Officer",
+        "Chief Audit Executive",
+        "Risk & Fraud Strategist"
+      ],
+      "top_skills": [
+        "Fraud Investigation",
+        "Tracing",
+        "Expert Testimony"
+      ],
+      "human_edge": "Courtroom credibility and investigative judgment are irreplaceable.",
+      "crs": 25,
+      "category": "Highly Resilient",
+      "rank": 6
+    },
+    {
+      "career": "Commercial Pilot",
+      "domain": "Skilled Trades",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 10,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Aviation Safety Director",
+        "Flight Operations Lead",
+        "Aerospace Consultant"
+      ],
+      "top_skills": [
+        "Emergency Decision-Making",
+        "Aviation Licensing",
+        "Crew Leadership"
+      ],
+      "human_edge": "Strict aviation safety regulations keep two pilots in command.",
+      "crs": 25,
+      "category": "Highly Resilient",
+      "rank": 7
+    },
+    {
+      "career": "Regulatory Analyst",
+      "domain": "Finance & Law",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Compliance Officer",
+        "Policy Researcher",
+        "Risk & Fraud Strategist"
+      ],
+      "top_skills": [
+        "Regulatory Frameworks",
+        "Policy Auditing",
+        "Risk Assessment"
+      ],
+      "human_edge": "Legal accountability and interpretation cannot be delegated to AI.",
+      "crs": 24,
+      "category": "Highly Resilient",
+      "rank": 8
+    },
+    {
+      "career": "Cybersecurity Incident Responder",
+      "domain": "Tech & AI",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "CISO",
+        "Threat Intelligence Lead",
+        "Cloud Security Architect"
+      ],
+      "top_skills": [
+        "Forensics",
+        "Containment",
+        "Adversarial Analysis"
+      ],
+      "human_edge": "Live breach containment requires decisive human command.",
+      "crs": 24,
+      "category": "Highly Resilient",
+      "rank": 9
+    },
+    {
+      "career": "Clinical Psychologist",
+      "domain": "Healthcare",
+      "automation_risk": 2,
+      "income_stability": 8,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Behavioral Health Director",
+        "Executive Coach",
+        "Organizational Psychologist"
+      ],
+      "top_skills": [
+        "Therapeutic Alliance",
+        "Trauma Care",
+        "Clinical Licensing"
+      ],
+      "human_edge": "Healing relies on genuine human presence and trust.",
+      "crs": 24,
+      "category": "Highly Resilient",
+      "rank": 10
+    },
+    {
+      "career": "AI Safety & Eval Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "AI Agent Architect",
+        "Policy Researcher",
+        "Principal Security Engineer"
+      ],
+      "top_skills": [
+        "Red-Teaming",
+        "Statistical Evals",
+        "Alignment Testing"
+      ],
+      "human_edge": "Measuring failure modes of AI systems grows as AI scales.",
+      "crs": 24,
+      "category": "Highly Resilient",
+      "rank": 11
+    },
+    {
+      "career": "Corporate Lawyer",
+      "domain": "Finance & Law",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Regulatory Analyst",
+        "Patent Attorney",
+        "General Counsel"
+      ],
+      "top_skills": [
+        "Contract Negotiation",
+        "Fiduciary Liability",
+        "Dispute Strategy"
+      ],
+      "human_edge": "Bar licensing and legal liability keep lawyers essential.",
+      "crs": 24,
+      "category": "Highly Resilient",
+      "rank": 12
+    },
+    {
+      "career": "Registered Nurse",
+      "domain": "Healthcare",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Nurse Practitioner",
+        "Clinical Informatics Lead",
+        "Public Health Director"
+      ],
+      "top_skills": [
+        "Patient Care",
+        "Triage Judgment",
+        "Clinical Procedures"
+      ],
+      "human_edge": "Hands-on bedside care and empathy are fundamentally human.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 13
+    },
+    {
+      "career": "Physical Therapist",
+      "domain": "Healthcare",
+      "automation_risk": 2,
+      "income_stability": 8,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Sports Rehab Director",
+        "Occupational Therapist",
+        "Clinical Clinic Owner"
+      ],
+      "top_skills": [
+        "Biomechanics",
+        "Hands-On Rehab",
+        "Patient Coaching"
+      ],
+      "human_edge": "Physical therapy requires tactile feedback and human encouragement.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 14
+    },
+    {
+      "career": "Risk & Fraud Strategist",
+      "domain": "Finance & Law",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Compliance Officer",
+        "Cybersecurity Specialist",
+        "Chief Risk Officer"
+      ],
+      "top_skills": [
+        "Anomaly Modeling",
+        "Adversarial Thinking",
+        "Regulatory Reporting"
+      ],
+      "human_edge": "Fraud adapts constantly and needs sharp human judgment.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 15
+    },
+    {
+      "career": "Construction Project Manager",
+      "domain": "Skilled Trades",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Real Estate Development Lead",
+        "Infrastructure Program Director",
+        "Urban Planner"
+      ],
+      "top_skills": [
+        "On-Site Coordination",
+        "Subcontractor Negotiation",
+        "Safety Compliance"
+      ],
+      "human_edge": "Physical job sites require real-world coordination and authority.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 16
+    },
+    {
+      "career": "Cloud Solutions Architect",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Principal Infrastructure Architect",
+        "Cybersecurity Specialist",
+        "Engineering Director"
+      ],
+      "top_skills": [
+        "Multi-Cloud Design",
+        "Cost Optimization",
+        "Reliability Engineering"
+      ],
+      "human_edge": "Trade-offs across latency, cost, and compliance need ownership.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 17
+    },
+    {
+      "career": "Biotech Research Scientist",
+      "domain": "Healthcare",
+      "automation_risk": 3,
+      "income_stability": 8,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Bioinformatics Lead",
+        "R&D Director",
+        "Patent Attorney"
+      ],
+      "top_skills": [
+        "Wet-Lab Design",
+        "Experimental Rigor",
+        "Regulatory Trials"
+      ],
+      "human_edge": "AI predicts candidates; wet-lab validation and discovery stay vital.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 18
+    },
+    {
+      "career": "AI Agent Architect",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Staff Systems Architect",
+        "AI Safety & Eval Engineer",
+        "CTO"
+      ],
+      "top_skills": [
+        "Tool Use",
+        "Guardrails",
+        "Multi-Agent Orchestration"
+      ],
+      "human_edge": "Designing safe autonomous workflows requires deep systems judgment.",
+      "crs": 23,
+      "category": "Highly Resilient",
+      "rank": 19
+    },
+    {
+      "career": "Industrial Automation Mechanic",
+      "domain": "Skilled Trades",
+      "automation_risk": 2,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Robotics Field Technician",
+        "Plant Operations Manager",
+        "Controls Engineer"
+      ],
+      "top_skills": [
+        "PLC Programming",
+        "Pneumatics",
+        "Predictive Maintenance"
+      ],
+      "human_edge": "Factories automating means higher demand for people fixing machines.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 20
+    },
+    {
+      "career": "Product Manager",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "AI Product Lead",
+        "Founder / GM",
+        "Management Consultant"
+      ],
+      "top_skills": [
+        "Customer Discovery",
+        "Prioritization",
+        "Cross-Functional Alignment"
+      ],
+      "human_edge": "Deciding what to build and why stays a human leadership role.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 21
+    },
+    {
+      "career": "Policy Researcher",
+      "domain": "Finance & Law",
+      "automation_risk": 3,
+      "income_stability": 8,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Public Health Director",
+        "Urban Planner",
+        "Regulatory Analyst"
+      ],
+      "top_skills": [
+        "Econometrics",
+        "Stakeholder Alignment",
+        "Policy Design"
+      ],
+      "human_edge": "Normative trade-offs and governance require human judgment.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 22
+    },
+    {
+      "career": "Enterprise Account Executive",
+      "domain": "Business & Ops",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "VP of Sales",
+        "Solutions Engineer",
+        "Strategic Partnerships Lead"
+      ],
+      "top_skills": [
+        "C-Suite Relationships",
+        "Complex Procurement",
+        "Value Discovery"
+      ],
+      "human_edge": "Large B2B contracts depend on human trust and executive alignment.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 23
+    },
+    {
+      "career": "Embedded Systems Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Robotics Field Technician",
+        "Autonomous Systems Architect",
+        "Hardware Lead"
+      ],
+      "top_skills": [
+        "C/C++",
+        "RTOS",
+        "Hardware Bring-up"
+      ],
+      "human_edge": "Physical hardware debugging resists pure software automation.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 24
+    },
+    {
+      "career": "Biomedical Engineer",
+      "domain": "Healthcare",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Medical Robotics Lead",
+        "Clinical Trials Director",
+        "Embedded Systems Engineer"
+      ],
+      "top_skills": [
+        "Medical Devices",
+        "FDA Validation",
+        "Signal Processing"
+      ],
+      "human_edge": "Safety-critical hardware for human bodies has steep barriers.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 25
+    },
+    {
+      "career": "AI/ML Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "AI Safety & Eval Engineer",
+        "AI Agent Architect",
+        "Principal ML Scientist"
+      ],
+      "top_skills": [
+        "PyTorch",
+        "Model Evaluation",
+        "Distributed Training"
+      ],
+      "human_edge": "Building and evaluating reliable AI systems stays high-leverage.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 26
+    },
+    {
+      "career": "Chartered Accountant",
+      "domain": "Finance & Law",
+      "automation_risk": 4,
+      "income_stability": 9,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Forensic Auditor",
+        "Fractional CFO",
+        "Tax Strategy Partner"
+      ],
+      "top_skills": [
+        "Statutory Audit",
+        "Financial Modeling",
+        "Tax Structuring"
+      ],
+      "human_edge": "Sign-off liability and complex advisory keep licensed CPAs/CAs strong.",
+      "crs": 22,
+      "category": "Highly Resilient",
+      "rank": 27
+    },
+    {
+      "career": "Robotics Field Technician",
+      "domain": "Skilled Trades",
+      "automation_risk": 2,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Industrial Automation Mechanic",
+        "Embedded Systems Engineer",
+        "Site Reliability Lead"
+      ],
+      "top_skills": [
+        "Mechatronics",
+        "Sensor Calibration",
+        "Field Diagnostics"
+      ],
+      "human_edge": "Someone must maintain the physical robots and automation hardware.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 28
+    },
+    {
+      "career": "Urban Planner",
+      "domain": "Business & Ops",
+      "automation_risk": 3,
+      "income_stability": 8,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Policy Researcher",
+        "Infrastructure Director",
+        "Sustainability Lead"
+      ],
+      "top_skills": [
+        "Zoning Law",
+        "Public Hearings",
+        "Spatial Systems"
+      ],
+      "human_edge": "Civic trade-offs and community consensus require human leadership.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 29
+    },
+    {
+      "career": "UX Researcher",
+      "domain": "Creative & Media",
+      "automation_risk": 3,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 9,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Product Manager",
+        "Brand Strategist",
+        "Service Design Lead"
+      ],
+      "top_skills": [
+        "Ethnography",
+        "Usability Testing",
+        "Behavioral Synthesis"
+      ],
+      "human_edge": "Observing real human friction cannot be faked by synthetic users.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 30
+    },
+    {
+      "career": "Solutions Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Enterprise Account Executive",
+        "Cloud Solutions Architect",
+        "Product Manager"
+      ],
+      "top_skills": [
+        "Live Prototyping",
+        "Technical Discovery",
+        "Executive Communication"
+      ],
+      "human_edge": "Bridging engineering depth and customer trust scales revenue.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 31
+    },
+    {
+      "career": "Compliance Officer",
+      "domain": "Finance & Law",
+      "automation_risk": 3,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Regulatory Analyst",
+        "Forensic Auditor",
+        "Corporate Lawyer"
+      ],
+      "top_skills": [
+        "AML/KYC Controls",
+        "Audit Governance",
+        "Regulatory Reporting"
+      ],
+      "human_edge": "Regulators require named human accountability.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 32
+    },
+    {
+      "career": "Management Consultant",
+      "domain": "Business & Ops",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 9,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Strategy & Ops Lead",
+        "Fractional COO",
+        "Product Manager"
+      ],
+      "top_skills": [
+        "Organizational Change",
+        "Executive Alignment",
+        "Problem Framing"
+      ],
+      "human_edge": "Slide generation automates; aligning political stakeholders does not.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 33
+    },
+    {
+      "career": "Cybersecurity Specialist",
+      "domain": "Tech & AI",
+      "automation_risk": 4,
+      "income_stability": 9,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Cybersecurity Incident Responder",
+        "Cloud Security Architect",
+        "Risk & Fraud Strategist"
+      ],
+      "top_skills": [
+        "Threat Modeling",
+        "Zero-Trust Networking",
+        "Incident Forensics"
+      ],
+      "human_edge": "Adversarial defense demands accountability and live judgment.",
+      "crs": 21,
+      "category": "Highly Resilient",
+      "rank": 34
+    },
+    {
+      "career": "Solar & EV Technician",
+      "domain": "Skilled Trades",
+      "automation_risk": 2,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 7,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Grid Micro-Storage Lead",
+        "Electrician",
+        "Fleet Operations Manager"
+      ],
+      "top_skills": [
+        "Power Electronics",
+        "High-Voltage Safety",
+        "Field Service"
+      ],
+      "human_edge": "Clean energy buildout creates huge hands-on physical demand.",
+      "crs": 20,
+      "category": "Highly Resilient",
+      "rank": 35
+    },
+    {
+      "career": "HVAC Technician",
+      "domain": "Skilled Trades",
+      "automation_risk": 2,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 7,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Building Automation Specialist",
+        "Facilities Engineering Lead",
+        "Energy Auditor"
+      ],
+      "top_skills": [
+        "Thermodynamics",
+        "Refrigeration",
+        "Smart Controls"
+      ],
+      "human_edge": "Physical installation and troubleshooting are automation-resistant.",
+      "crs": 20,
+      "category": "Highly Resilient",
+      "rank": 36
+    },
+    {
+      "career": "Investment Banker",
+      "domain": "Finance & Law",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 8,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Private Equity Principal",
+        "Corporate M&A Advisor",
+        "Fractional CFO"
+      ],
+      "top_skills": [
+        "Deal Origination",
+        "Valuation",
+        "Board Negotiation"
+      ],
+      "human_edge": "Pitch decks speed up; closing deals relies on relationship trust.",
+      "crs": 20,
+      "category": "Highly Resilient",
+      "rank": 37
+    },
+    {
+      "career": "DevOps / SRE Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 4,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Cloud Solutions Architect",
+        "Platform Engineering Lead",
+        "Cybersecurity Incident Responder"
+      ],
+      "top_skills": [
+        "Kubernetes",
+        "Observability",
+        "Incident Command"
+      ],
+      "human_edge": "On-call outage resolution under pressure remains human-critical.",
+      "crs": 20,
+      "category": "Highly Resilient",
+      "rank": 38
+    },
+    {
+      "career": "K-12 STEM Educator",
+      "domain": "Business & Ops",
+      "automation_risk": 3,
+      "income_stability": 7,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Curriculum Director",
+        "EdTech Product Manager",
+        "Corporate L&D Coach"
+      ],
+      "top_skills": [
+        "Mentorship",
+        "Classroom Leadership",
+        "Student Motivation"
+      ],
+      "human_edge": "Information is free; inspiring and mentoring young minds is human.",
+      "crs": 19,
+      "category": "Resilient",
+      "rank": 39
+    },
+    {
+      "career": "Supply Chain Manager",
+      "domain": "Business & Ops",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "VP of Global Operations",
+        "Construction Project Manager",
+        "Risk & Fraud Strategist"
+      ],
+      "top_skills": [
+        "Vendor Negotiation",
+        "Contingency Planning",
+        "Logistics Systems"
+      ],
+      "human_edge": "Real-world disruptions require rapid vendor judgment.",
+      "crs": 19,
+      "category": "Resilient",
+      "rank": 40
+    },
+    {
+      "career": "Product Designer",
+      "domain": "Creative & Media",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "UX Researcher",
+        "Design Systems Lead",
+        "Product Manager"
+      ],
+      "top_skills": [
+        "Interaction Design",
+        "User Flows",
+        "Prototyping"
+      ],
+      "human_edge": "UI pixels generate fast; solving real workflow friction endures.",
+      "crs": 19,
+      "category": "Resilient",
+      "rank": 41
+    },
+    {
+      "career": "Data Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 4,
+      "income_stability": 9,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 7,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "AI/ML Engineer",
+        "Cloud Solutions Architect",
+        "Staff Data Platform Engineer"
+      ],
+      "top_skills": [
+        "SQL",
+        "Streaming Pipelines",
+        "Data Governance"
+      ],
+      "human_edge": "Messy enterprise data and reliability require strong engineering.",
+      "crs": 19,
+      "category": "Resilient",
+      "rank": 42
+    },
+    {
+      "career": "Pharmacist",
+      "domain": "Healthcare",
+      "automation_risk": 5,
+      "income_stability": 8,
+      "barrier_to_entry": 9,
+      "judgment_requirement": 7,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Clinical Pharmacologist",
+        "Biotech Regulatory Lead",
+        "Healthcare Informatics"
+      ],
+      "top_skills": [
+        "Drug Interactions",
+        "Patient Counseling",
+        "Clinical Governance"
+      ],
+      "human_edge": "Dispensing automates; clinical safety oversight remains licensed.",
+      "crs": 19,
+      "category": "Resilient",
+      "rank": 43
+    },
+    {
+      "career": "Electrician",
+      "domain": "Skilled Trades",
+      "automation_risk": 3,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 6,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Industrial Automation Mechanic",
+        "Solar & EV Technician",
+        "Construction Project Manager"
+      ],
+      "top_skills": [
+        "High-Voltage Safety",
+        "Diagnostics",
+        "Smart Grid Wiring"
+      ],
+      "human_edge": "Physical environments and licensing keep demand deeply resilient.",
+      "crs": 18,
+      "category": "Resilient",
+      "rank": 44
+    },
+    {
+      "career": "Chef / Culinary Director",
+      "domain": "Skilled Trades",
+      "automation_risk": 3,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Hospitality Operations Director",
+        "Food R&D Lead",
+        "Culinary Entrepreneur"
+      ],
+      "top_skills": [
+        "Flavor Craft",
+        "Kitchen Leadership",
+        "Supply Sourcing"
+      ],
+      "human_edge": "Taste, hospitality, and live kitchen orchestration stay human.",
+      "crs": 18,
+      "category": "Resilient",
+      "rank": 45
+    },
+    {
+      "career": "Executive Recruiter",
+      "domain": "Business & Ops",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Head of Talent",
+        "Organizational Design Advisor",
+        "People Analytics Lead"
+      ],
+      "top_skills": [
+        "Executive Assessment",
+        "Backchannel Trust",
+        "Offer Closing"
+      ],
+      "human_edge": "Resume screening automates; closing top 1% talent is deeply human.",
+      "crs": 18,
+      "category": "Resilient",
+      "rank": 46
+    },
+    {
+      "career": "Customer Success Manager",
+      "domain": "Business & Ops",
+      "automation_risk": 4,
+      "income_stability": 8,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Solutions Engineer",
+        "Enterprise Account Executive",
+        "Head of Customer Ops"
+      ],
+      "top_skills": [
+        "Renewal Strategy",
+        "Executive QBRs",
+        "Churn Prevention"
+      ],
+      "human_edge": "AI answers tickets; humans own renewals and executive relationships.",
+      "crs": 18,
+      "category": "Resilient",
+      "rank": 47
+    },
+    {
+      "career": "Video Producer / Director",
+      "domain": "Creative & Media",
+      "automation_risk": 4,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Creative Director",
+        "Brand Strategist",
+        "Documentary Producer"
+      ],
+      "top_skills": [
+        "Story Arc",
+        "Directing Talent",
+        "Live Production"
+      ],
+      "human_edge": "AI makes clips; directing authentic human stories stands out.",
+      "crs": 17,
+      "category": "Resilient",
+      "rank": 48
+    },
+    {
+      "career": "Corporate L&D Coach",
+      "domain": "Business & Ops",
+      "automation_risk": 4,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "Executive Coach",
+        "Organizational Psychologist",
+        "AI Transformation Lead"
+      ],
+      "top_skills": [
+        "Facilitation",
+        "Behavioral Change",
+        "Leadership Coaching"
+      ],
+      "human_edge": "Teams need human accountability and live coaching to adapt.",
+      "crs": 17,
+      "category": "Resilient",
+      "rank": 49
+    },
+    {
+      "career": "Brand Strategist",
+      "domain": "Creative & Media",
+      "automation_risk": 4,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 8,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Product Marketing Lead",
+        "Creative Director",
+        "Management Consultant"
+      ],
+      "top_skills": [
+        "Market Positioning",
+        "Cultural Insight",
+        "Narrative Strategy"
+      ],
+      "human_edge": "Differentiation in a sea of AI content demands original taste.",
+      "crs": 17,
+      "category": "Resilient",
+      "rank": 50
+    },
+    {
+      "career": "Plumber",
+      "domain": "Skilled Trades",
+      "automation_risk": 3,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 6,
+      "ai_impact": "AI-Proof / Human-Trust",
+      "pivot_paths": [
+        "HVAC Technician",
+        "Construction Project Manager",
+        "Facilities Director"
+      ],
+      "top_skills": [
+        "Pipe Systems",
+        "Code Compliance",
+        "On-Site Diagnostics"
+      ],
+      "human_edge": "Unpredictable physical repairs cannot be outsourced to LLMs.",
+      "crs": 16,
+      "category": "Resilient",
+      "rank": 51
+    },
+    {
+      "career": "Software Developer",
+      "domain": "Tech & AI",
+      "automation_risk": 6,
+      "income_stability": 8,
+      "barrier_to_entry": 7,
+      "judgment_requirement": 7,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "AI Agent Architect",
+        "Cloud Solutions Architect",
+        "Cybersecurity Specialist"
+      ],
+      "top_skills": [
+        "System Design",
+        "Distributed Systems",
+        "Security Reviews"
+      ],
+      "human_edge": "Boilerplate code is cheap; architecture and debugging complexity grow.",
+      "crs": 16,
+      "category": "Resilient",
+      "rank": 52
+    },
+    {
+      "career": "Field Sales Executive",
+      "domain": "Business & Ops",
+      "automation_risk": 5,
+      "income_stability": 7,
+      "barrier_to_entry": 6,
+      "judgment_requirement": 7,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Enterprise Account Executive",
+        "Management Consultant",
+        "Partnerships Lead"
+      ],
+      "top_skills": [
+        "Negotiation",
+        "Executive Discovery",
+        "Complex Deal Structuring"
+      ],
+      "human_edge": "In-person trust and multi-stakeholder deals remain human-led.",
+      "crs": 15,
+      "category": "Resilient",
+      "rank": 53
+    },
+    {
+      "career": "Data Analyst",
+      "domain": "Tech & AI",
+      "automation_risk": 6,
+      "income_stability": 7,
+      "barrier_to_entry": 5,
+      "judgment_requirement": 6,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Data Engineer",
+        "Product Manager",
+        "Risk & Fraud Strategist"
+      ],
+      "top_skills": [
+        "SQL",
+        "Experiment Design",
+        "Business Storytelling"
+      ],
+      "human_edge": "Automated dashboards are common; framing the right question matters.",
+      "crs": 12,
+      "category": "Moderate",
+      "rank": 54
+    },
+    {
+      "career": "Technical Writer",
+      "domain": "Creative & Media",
+      "automation_risk": 6,
+      "income_stability": 6,
+      "barrier_to_entry": 5,
+      "judgment_requirement": 6,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Developer Advocate",
+        "Solutions Engineer",
+        "Product Manager"
+      ],
+      "top_skills": [
+        "API Docs",
+        "Developer Onboarding",
+        "Systems Comprehension"
+      ],
+      "human_edge": "Drafting prose is easy; understanding developer workflows is rare.",
+      "crs": 11,
+      "category": "Moderate",
+      "rank": 55
+    },
+    {
+      "career": "Graphic Designer",
+      "domain": "Creative & Media",
+      "automation_risk": 6,
+      "income_stability": 6,
+      "barrier_to_entry": 5,
+      "judgment_requirement": 6,
+      "ai_impact": "Augmented (10x)",
+      "pivot_paths": [
+        "Product Designer",
+        "Brand Strategist",
+        "Creative Director"
+      ],
+      "top_skills": [
+        "Design Systems",
+        "UX Architecture",
+        "Visual Storytelling"
+      ],
+      "human_edge": "AI generates assets; humans own brand coherence and product taste.",
+      "crs": 11,
+      "category": "Moderate",
+      "rank": 56
+    },
+    {
+      "career": "Paralegal",
+      "domain": "Finance & Law",
+      "automation_risk": 7,
+      "income_stability": 6,
+      "barrier_to_entry": 5,
+      "judgment_requirement": 5,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Compliance Officer",
+        "Legal Operations Manager",
+        "Corporate Lawyer"
+      ],
+      "top_skills": [
+        "Legal Ops Automation",
+        "E-Discovery Systems",
+        "Regulatory Filings"
+      ],
+      "human_edge": "Document review automates; specialize in compliance or legal ops.",
+      "crs": 9,
+      "category": "High Risk",
+      "rank": 57
+    },
+    {
+      "career": "AI Prompt Engineer",
+      "domain": "Tech & AI",
+      "automation_risk": 7,
+      "income_stability": 6,
+      "barrier_to_entry": 4,
+      "judgment_requirement": 5,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "AI Safety & Eval Engineer",
+        "AI/ML Engineer",
+        "Product Manager"
+      ],
+      "top_skills": [
+        "Evaluation Harnesses",
+        "Python",
+        "Agentic Workflows"
+      ],
+      "human_edge": "Ad-hoc prompting fades; systematic AI evals and engineering endure.",
+      "crs": 8,
+      "category": "High Risk",
+      "rank": 58
+    },
+    {
+      "career": "Tax Preparer",
+      "domain": "Finance & Law",
+      "automation_risk": 8,
+      "income_stability": 5,
+      "barrier_to_entry": 4,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Chartered Accountant",
+        "Wealth Advisor",
+        "Compliance Officer"
+      ],
+      "top_skills": [
+        "Cross-Border Tax",
+        "Audit Defense",
+        "Estate Planning"
+      ],
+      "human_edge": "Standard filings automate; complex tax structuring requires judgment.",
+      "crs": 5,
+      "category": "High Risk",
+      "rank": 59
+    },
+    {
+      "career": "Bookkeeper",
+      "domain": "Finance & Law",
+      "automation_risk": 8,
+      "income_stability": 5,
+      "barrier_to_entry": 4,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Chartered Accountant",
+        "Financial Controller",
+        "Forensic Auditor"
+      ],
+      "top_skills": [
+        "GAAP/IFRS",
+        "Cashflow Modeling",
+        "Tax Compliance"
+      ],
+      "human_edge": "Receipt categorization is automated; advisory and audit stay safe.",
+      "crs": 5,
+      "category": "High Risk",
+      "rank": 60
+    },
+    {
+      "career": "QA Manual Tester",
+      "domain": "Tech & AI",
+      "automation_risk": 8,
+      "income_stability": 5,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "SDET / QA Automation Engineer",
+        "Product Operations",
+        "Data Analyst"
+      ],
+      "top_skills": [
+        "Playwright/Pytest",
+        "API Testing",
+        "Release Reliability"
+      ],
+      "human_edge": "Clicking test scripts is automated; shift to owning test automation.",
+      "crs": 4,
+      "category": "High Risk",
+      "rank": 61
+    },
+    {
+      "career": "Helpdesk Tier-1 Technician",
+      "domain": "Tech & AI",
+      "automation_risk": 8,
+      "income_stability": 5,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "DevOps / SRE Engineer",
+        "Cybersecurity Specialist",
+        "Cloud Support Engineer"
+      ],
+      "top_skills": [
+        "Linux",
+        "Networking",
+        "Identity & Access Management"
+      ],
+      "human_edge": "Password resets automate; move up the stack to infrastructure.",
+      "crs": 4,
+      "category": "High Risk",
+      "rank": 62
+    },
+    {
+      "career": "Customer Support Agent",
+      "domain": "Business & Ops",
+      "automation_risk": 8,
+      "income_stability": 5,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Customer Success Manager",
+        "Solutions Engineer",
+        "Product Operations"
+      ],
+      "top_skills": [
+        "Account Onboarding",
+        "Technical Troubleshooting",
+        "Stakeholder Empathy"
+      ],
+      "human_edge": "Tier-1 scripts automate fast; high-touch retention requires human trust.",
+      "crs": 4,
+      "category": "High Risk",
+      "rank": 63
+    },
+    {
+      "career": "Social Media Coordinator",
+      "domain": "Creative & Media",
+      "automation_risk": 8,
+      "income_stability": 4,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 4,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Community Builder",
+        "Brand Strategist",
+        "Creator Partnerships Lead"
+      ],
+      "top_skills": [
+        "Live Community Hosting",
+        "Video Storytelling",
+        "Event Marketing"
+      ],
+      "human_edge": "Scheduled posts automate; real community building stays human.",
+      "crs": 3,
+      "category": "High Risk",
+      "rank": 64
+    },
+    {
+      "career": "Junior Content Writer",
+      "domain": "Creative & Media",
+      "automation_risk": 8,
+      "income_stability": 4,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 3,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "UX Researcher",
+        "Brand Strategist",
+        "Technical Product Marketer"
+      ],
+      "top_skills": [
+        "User Research",
+        "Positioning",
+        "Product Storytelling"
+      ],
+      "human_edge": "Generic text is free; strategy and real-world voice stay valuable.",
+      "crs": 2,
+      "category": "High Risk",
+      "rank": 65
+    },
+    {
+      "career": "Medical Billing Clerk",
+      "domain": "Healthcare",
+      "automation_risk": 9,
+      "income_stability": 4,
+      "barrier_to_entry": 3,
+      "judgment_requirement": 3,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Healthcare Revenue Analyst",
+        "Health Informatics Specialist",
+        "Compliance Officer"
+      ],
+      "top_skills": [
+        "EHR Systems",
+        "Healthcare Compliance",
+        "Data Auditing"
+      ],
+      "human_edge": "Claim coding automates rapidly; shift to healthcare compliance/data.",
+      "crs": 1,
+      "category": "High Risk",
+      "rank": 66
+    },
+    {
+      "career": "Basic SEO Copywriter",
+      "domain": "Creative & Media",
+      "automation_risk": 9,
+      "income_stability": 3,
+      "barrier_to_entry": 2,
+      "judgment_requirement": 3,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "UX Researcher",
+        "Technical Writer",
+        "Product Marketing Manager"
+      ],
+      "top_skills": [
+        "Conversion Research",
+        "Product Messaging",
+        "Lifecycle Analytics"
+      ],
+      "human_edge": "Keyword-stuffed blogs are dead; pivot to conversion and product.",
+      "crs": -1,
+      "category": "High Risk",
+      "rank": 67
+    },
+    {
+      "career": "Data Entry Operator",
+      "domain": "Business & Ops",
+      "automation_risk": 9,
+      "income_stability": 3,
+      "barrier_to_entry": 2,
+      "judgment_requirement": 2,
+      "ai_impact": "High Automation Risk",
+      "pivot_paths": [
+        "Data Engineer",
+        "Operations Analyst",
+        "QA Automation Engineer"
+      ],
+      "top_skills": [
+        "SQL",
+        "Python Basics",
+        "Data Hygiene"
+      ],
+      "human_edge": "Routine typing is fully automatable; shift to owning data pipelines.",
+      "crs": -2,
+      "category": "High Risk",
+      "rank": 68
+    }
+  ]
+}

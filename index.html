@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Career Survival Guide (2026) — Resilience Scores &amp; Pivot Compass</title>
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: #11182c;
+      --surface-2: #18233f;
+      --border: #253459;
+      --text: #eef2ff;
+      --muted: #9aa8cc;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --purple: #a78bfa;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top left, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .container { max-width: 1240px; margin: 0 auto; padding: 28px 20px 64px; }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
+    .subtitle { margin: 0; color: var(--muted); font-size: 0.97rem; max-width: 720px; }
+    .header-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--surface-2); border-color: var(--accent); }
+    .btn-primary { background: #0284c7; border-color: #0284c7; color: #fff; }
+    .btn-primary:hover { background: #0369a1; }
+    .btn-sm { padding: 5px 10px; font-size: 0.8rem; border-radius: 8px; }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .kpi-label { color: var(--muted); font-size: 0.77rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.55rem; font-weight: 700; margin-top: 4px; }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .tab-btn {
+      padding: 8px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+    }
+    .tab-btn.active { background: rgba(56, 189, 248, 0.16); border-color: var(--accent); color: #fff; }
+
+    .quiz-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .quiz-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .quiz-card label { display: block; font-weight: 600; margin-bottom: 8px; font-size: 0.92rem; }
+    .quiz-card select, .controls input, .controls select, .compare-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.9rem;
+      outline: none;
+    }
+
+    .rec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .rec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .rec-card.top { border-color: #22c55e; }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: 2fr repeat(4, minmax(135px, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 980px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .controls input { grid-column: 1 / -1; }
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-bottom: 10px;
+    }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 960px; }
+    th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: middle; }
+    th {
+      background: var(--surface-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tbody tr:hover { background: rgba(56, 189, 248, 0.05); }
+    tbody tr:last-child td { border-bottom: none; }
+
+    .sub-text { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .tier-high { background: rgba(34, 197, 94, 0.18); color: #4ade80; }
+    .tier-res { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; }
+    .tier-mod { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
+    .tier-risk { background: rgba(239, 68, 68, 0.18); color: #f87171; }
+    .impact-badge { background: rgba(167, 139, 250, 0.16); color: #c4b5fd; }
+
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 14px;
+    }
+    @media (max-width: 780px) { .compare-grid { grid-template-columns: 1fr; } }
+
+    .bar-wrap { margin: 10px 0; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 4px; }
+    .bar-track { height: 8px; border-radius: 999px; background: var(--bg); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+    .bar-fill.risk { background: var(--red); }
+    .bar-fill.good { background: var(--green); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>AI Career Survival Guide (2026)</h1>
+        <p class="subtitle">
+          Confused about your career because of AI? Check your role's <strong>Career Resilience Score (CRS)</strong>, explore 60+ careers, and find concrete pivot paths.
+        </p>
+      </div>
+      <div class="header-actions">
+        <a class="btn" href="career_rankings_output.csv" download>Download Rankings CSV</a>
+        <a class="btn" href="https://github.com/hemant2ai/New-Career" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a class="btn btn-primary" href="https://github.com/hemant2ai/New-Career/issues/new/choose" target="_blank" rel="noopener noreferrer">+ Suggest Career</a>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Careers Analyzed</div>
+        <div class="kpi-value" id="kpi-total">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Highly Resilient (CRS ≥ 20)</div>
+        <div class="kpi-value" id="kpi-resilient">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">AI-Proof / Human-Trust</div>
+        <div class="kpi-value" id="kpi-proof">—</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">High Risk (Need Pivot)</div>
+        <div class="kpi-value" id="kpi-risk">—</div>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Modes">
+      <button type="button" class="tab-btn active" data-tab="quiz">🧭 Career Pivot Quiz</button>
+      <button type="button" class="tab-btn" data-tab="explore">📊 Explore All Careers</button>
+      <button type="button" class="tab-btn" data-tab="compare">⚔️ Compare Two Careers</button>
+    </nav>
+
+    <section id="quiz-panel">
+      <p class="subtitle">Answer 4 quick questions to get your Top 3 AI-resilient career matches and the exact skills to start learning today.</p>
+      <div class="quiz-grid" style="margin-top: 14px;">
+        <div class="quiz-card">
+          <label for="q-domain">1. Which area fits your background or interest?</label>
+          <select id="q-domain">
+            <option value="Tech & AI">Tech &amp; AI</option>
+            <option value="Creative & Media">Creative, UX &amp; Media</option>
+            <option value="Business & Ops">Business, Sales &amp; Ops</option>
+            <option value="Finance & Law">Finance, Law &amp; Policy</option>
+            <option value="Healthcare">Healthcare &amp; Life Sciences</option>
+            <option value="Skilled Trades">Skilled Trades &amp; Physical Tech</option>
+            <option value="any">Open to Anything</option>
+          </select>
+        </div>
+        <div class="quiz-card">
+          <label for="q-style">2. How do you prefer to handle AI?</label>
+          <select id="q-style">
+            <option value="all">Either (show strongest overall)</option>
+            <option value="AI-Proof / Human-Trust">AI-Proof / Human-Trust (low AI dependency)</option>
+            <option value="Augmented (10x)">Augmented (build or work 10x faster with AI)</option>
+          </select>
+        </div>
+        <div class="quiz-card">
+          <label for="q-barrier">3. How steep a certification/learning curve?</label>
+          <select id="q-barrier">
+            <option value="fast">Fast Pivot (Barrier ≤ 7 — skills &amp; portfolio)</option>
+            <option value="any">Any (including degrees &amp; licensing)</option>
+          </select>
+        </div>
+        <div class="quiz-card">
+          <label for="q-role">4. Optional: Your current role (to check risk)</label>
+          <select id="q-role">
+            <option value="">Skip / None selected</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="current-role-banner" class="rec-card" hidden style="margin-bottom: 14px; border-color: var(--amber);"></div>
+      <h2 style="margin: 8px 0 4px; font-size: 1.15rem;">Your Top 3 AI-Resilient Career Matches</h2>
+      <div id="quiz-results" class="rec-grid"></div>
+    </section>
+
+    <section id="explore-panel" hidden>
+      <div class="controls">
+        <input type="search" id="search" placeholder="Search career, skill, or pivot path..." />
+        <select id="domain-filter" aria-label="Filter by domain">
+          <option value="all">All Domains</option>
+        </select>
+        <select id="tier-filter" aria-label="Filter by resilience tier">
+          <option value="all">All Resilience Tiers</option>
+          <option value="Highly Resilient">Highly Resilient</option>
+          <option value="Resilient">Resilient</option>
+          <option value="Moderate">Moderate</option>
+          <option value="High Risk">High Risk</option>
+        </select>
+        <select id="impact-filter" aria-label="Filter by AI impact">
+          <option value="all">All AI Impact Types</option>
+          <option value="AI-Proof / Human-Trust">AI-Proof / Human-Trust</option>
+          <option value="Augmented (10x)">Augmented (10x)</option>
+          <option value="High Automation Risk">High Automation Risk</option>
+        </select>
+        <select id="sort-by" aria-label="Sort careers">
+          <option value="crs_desc">Sort: Highest CRS</option>
+          <option value="risk_asc">Sort: Lowest Automation Risk</option>
+          <option value="crs_asc">Sort: Most Vulnerable First</option>
+        </select>
+      </div>
+
+      <div class="meta-bar">
+        <span id="explore-count">Loading careers...</span>
+        <button type="button" class="btn btn-sm" id="reset-btn">Reset Filters</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Career</th>
+              <th>Domain</th>
+              <th>CRS</th>
+              <th>Tier</th>
+              <th>AI Impact</th>
+              <th>Recommended Pivots &amp; Skills</th>
+            </tr>
+          </thead>
+          <tbody id="careers-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="compare-panel" hidden>
+      <p class="subtitle">Compare any two careers across Automation Risk, Income Stability, Barrier to Entry, Judgment Requirement, and overall CRS.</p>
+      <div class="compare-grid">
+        <div>
+          <label class="sub-text" for="cmp-a">Career A (e.g. Current Role)</label>
+          <select id="cmp-a" class="compare-select"></select>
+        </div>
+        <div>
+          <label class="sub-text" for="cmp-b">Career B (e.g. Target Pivot)</label>
+          <select id="cmp-b" class="compare-select"></select>
+        </div>
+      </div>
+      <div id="compare-cards" class="compare-grid"></div>
+    </section>
+  </div>
+
+  <script>
+    let allCareers = [];
+
+    function tierClass(tier) {
+      if (tier === "Highly Resilient") return "badge tier-high";
+      if (tier === "Resilient") return "badge tier-res";
+      if (tier === "Moderate") return "badge tier-mod";
+      return "badge tier-risk";
+    }
+
+    async function loadData() {
+      const resp = await fetch("data/careers.json", { cache: "no-store" });
+      const payload = await resp.json();
+      allCareers = payload.careers || [];
+    }
+
+    function populateControls() {
+      const domains = [...new Set(allCareers.map(c => c.domain).filter(Boolean))].sort();
+      const domSel = document.getElementById("domain-filter");
+      domains.forEach(d => {
+        const o = document.createElement("option");
+        o.value = d;
+        o.textContent = d;
+        domSel.appendChild(o);
+      });
+
+      const names = allCareers.map(c => c.career).slice().sort();
+      ["q-role", "cmp-a", "cmp-b"].forEach(id => {
+        const sel = document.getElementById(id);
+        names.forEach(name => {
+          const o = document.createElement("option");
+          o.value = name;
+          o.textContent = name;
+          sel.appendChild(o);
+        });
+      });
+
+      if (names.includes("Junior Content Writer")) document.getElementById("cmp-a").value = "Junior Content Writer";
+      if (names.includes("UX Researcher")) document.getElementById("cmp-b").value = "UX Researcher";
+
+      document.getElementById("kpi-total").textContent = String(allCareers.length);
+      document.getElementById("kpi-resilient").textContent = String(allCareers.filter(c => c.crs >= 20).length);
+      document.getElementById("kpi-proof").textContent = String(allCareers.filter(c => c.ai_impact.includes("AI-Proof")).length);
+      document.getElementById("kpi-risk").textContent = String(allCareers.filter(c => c.category === "High Risk").length);
+    }
+
+    function switchTab(tab) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      document.getElementById("quiz-panel").hidden = tab !== "quiz";
+      document.getElementById("explore-panel").hidden = tab !== "explore";
+      document.getElementById("compare-panel").hidden = tab !== "compare";
+      if (tab === "compare") renderCompare();
+    }
+
+    function renderQuiz() {
+      const domain = document.getElementById("q-domain").value;
+      const style = document.getElementById("q-style").value;
+      const barrier = document.getElementById("q-barrier").value;
+      const currentName = document.getElementById("q-role").value;
+
+      const current = allCareers.find(c => c.career === currentName);
+      const banner = document.getElementById("current-role-banner");
+      if (current) {
+        banner.hidden = false;
+        banner.innerHTML = "";
+        const h = document.createElement("strong");
+        h.textContent = `Current Role Check: ${current.career} — CRS ${current.crs} (${current.category})`;
+        const p = document.createElement("div");
+        p.className = "sub-text";
+        p.style.fontSize = "0.88rem";
+        p.textContent = `${current.ai_impact} · ${current.human_edge} Suggested pivots: ${(current.pivot_paths || []).join(", ")}`;
+        banner.append(h, p);
+      } else {
+        banner.hidden = true;
+      }
+
+      let pool = allCareers.filter(c => c.career !== currentName && c.crs >= 15);
+      if (domain !== "any") {
+        const domMatches = pool.filter(c => c.domain === domain);
+        if (domMatches.length >= 2) pool = domMatches;
+      }
+      if (style !== "all") {
+        const styleMatches = pool.filter(c => c.ai_impact === style);
+        if (styleMatches.length >= 2) pool = styleMatches;
+      }
+      if (barrier === "fast") {
+        const fastMatches = pool.filter(c => c.barrier_to_entry <= 7);
+        if (fastMatches.length >= 2) pool = fastMatches;
+      }
+
+      const pivotSet = new Set((current ? current.pivot_paths : []).map(p => p.toLowerCase()));
+      pool.sort((a, b) => {
+        const aBoost = pivotSet.has(a.career.toLowerCase()) ? 10 : 0;
+        const bBoost = pivotSet.has(b.career.toLowerCase()) ? 10 : 0;
+        return (b.crs + bBoost) - (a.crs + aBoost);
+      });
+
+      const container = document.getElementById("quiz-results");
+      container.innerHTML = "";
+      pool.slice(0, 3).forEach((c, idx) => {
+        const card = document.createElement("div");
+        card.className = `rec-card${idx === 0 ? " top" : ""}`;
+
+        const topRow = document.createElement("div");
+        topRow.style.display = "flex";
+        topRow.style.justifyContent = "space-between";
+        topRow.style.alignItems = "center";
+        const title = document.createElement("strong");
+        title.style.fontSize = "1.05rem";
+        title.textContent = `${idx + 1}. ${c.career}`;
+        const badge = document.createElement("span");
+        badge.className = tierClass(c.category);
+        badge.textContent = `CRS ${c.crs}`;
+        topRow.append(title, badge);
+
+        const meta = document.createElement("div");
+        meta.className = "sub-text";
+        meta.textContent = `${c.domain} · ${c.ai_impact} · Automation Risk ${c.automation_risk}/10`;
+
+        const why = document.createElement("p");
+        why.style.fontSize = "0.88rem";
+        why.style.margin = "10px 0";
+        why.textContent = c.human_edge;
+
+        const skills = document.createElement("div");
+        skills.className = "sub-text";
+        skills.style.color = "#cbd5e1";
+        skills.textContent = `Skills to learn: ${(c.top_skills || []).join(" · ")}`;
+
+        card.append(topRow, meta, why, skills);
+        container.appendChild(card);
+      });
+    }
+
+    function renderExplore() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const dom = document.getElementById("domain-filter").value;
+      const tier = document.getElementById("tier-filter").value;
+      const impact = document.getElementById("impact-filter").value;
+      const sort = document.getElementById("sort-by").value;
+
+      const filtered = allCareers.filter(c => {
+        if (dom !== "all" && c.domain !== dom) return false;
+        if (tier !== "all" && c.category !== tier) return false;
+        if (impact !== "all" && c.ai_impact !== impact) return false;
+        if (q) {
+          const hay = `${c.career} ${c.domain} ${c.human_edge} ${(c.pivot_paths || []).join(" ")} ${(c.top_skills || []).join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sort === "risk_asc") return a.automation_risk - b.automation_risk || b.crs - a.crs;
+        if (sort === "crs_asc") return a.crs - b.crs;
+        return b.crs - a.crs;
+      });
+
+      document.getElementById("explore-count").textContent = `Showing ${filtered.length} of ${allCareers.length} careers`;
+      const tbody = document.getElementById("careers-body");
+      tbody.innerHTML = "";
+
+      filtered.forEach(c => {
+        const tr = document.createElement("tr");
+
+        const tdRank = document.createElement("td");
+        tdRank.textContent = `#${c.rank}`;
+
+        const tdName = document.createElement("td");
+        const title = document.createElement("strong");
+        title.textContent = c.career;
+        const edge = document.createElement("div");
+        edge.className = "sub-text";
+        edge.textContent = c.human_edge;
+        tdName.append(title, edge);
+
+        const tdDom = document.createElement("td");
+        tdDom.textContent = c.domain;
+
+        const tdCrs = document.createElement("td");
+        tdCrs.style.fontWeight = "700";
+        tdCrs.textContent = String(c.crs);
+
+        const tdTier = document.createElement("td");
+        const tb = document.createElement("span");
+        tb.className = tierClass(c.category);
+        tb.textContent = c.category;
+        tdTier.appendChild(tb);
+
+        const tdImp = document.createElement("td");
+        const ib = document.createElement("span");
+        ib.className = "badge impact-badge";
+        ib.textContent = c.ai_impact;
+        tdImp.appendChild(ib);
+
+        const tdPiv = document.createElement("td");
+        const piv = document.createElement("div");
+        piv.style.fontSize = "0.84rem";
+        piv.textContent = `Pivots: ${(c.pivot_paths || []).join(", ")}`;
+        const sk = document.createElement("div");
+        sk.className = "sub-text";
+        sk.textContent = `Skills: ${(c.top_skills || []).join(", ")}`;
+        tdPiv.append(piv, sk);
+
+        tr.append(tdRank, tdName, tdDom, tdCrs, tdTier, tdImp, tdPiv);
+        tbody.appendChild(tr);
+      });
+    }
+
+    function renderCompare() {
+      const a = allCareers.find(c => c.career === document.getElementById("cmp-a").value);
+      const b = allCareers.find(c => c.career === document.getElementById("cmp-b").value);
+      const container = document.getElementById("compare-cards");
+      container.innerHTML = "";
+      if (!a || !b) return;
+
+      [a, b].forEach(c => {
+        const card = document.createElement("div");
+        card.className = "rec-card";
+
+        const h = document.createElement("h3");
+        h.style.margin = "0 0 4px";
+        h.textContent = `${c.career} — CRS ${c.crs}`;
+        const sub = document.createElement("div");
+        sub.className = "sub-text";
+        sub.style.marginBottom = "12px";
+        sub.textContent = `${c.domain} · ${c.category} · ${c.ai_impact}`;
+        card.append(h, sub);
+
+        [
+          ["Automation Risk (lower is safer)", c.automation_risk, "risk"],
+          ["Income Stability", c.income_stability, "good"],
+          ["Barrier to Entry", c.barrier_to_entry, "good"],
+          ["Judgment Requirement", c.judgment_requirement, "good"]
+        ].forEach(([label, val, cls]) => {
+          const wrap = document.createElement("div");
+          wrap.className = "bar-wrap";
+          const head = document.createElement("div");
+          head.className = "bar-head";
+          head.innerHTML = `<span>${label}</span><strong>${val}/10</strong>`;
+          const track = document.createElement("div");
+          track.className = "bar-track";
+          const fill = document.createElement("div");
+          fill.className = `bar-fill ${cls}`;
+          fill.style.width = `${val * 10}%`;
+          track.appendChild(fill);
+          wrap.append(head, track);
+          card.appendChild(wrap);
+        });
+
+        const piv = document.createElement("div");
+        piv.className = "sub-text";
+        piv.style.marginTop = "12px";
+        piv.textContent = `Recommended pivots: ${(c.pivot_paths || []).join(", ")}`;
+        card.appendChild(piv);
+
+        container.appendChild(card);
+      });
+    }
+
+    async function init() {
+      await loadData();
+      populateControls();
+      renderQuiz();
+      renderExplore();
+
+      document.querySelectorAll(".tab-btn").forEach(btn => btn.addEventListener("click", () => switchTab(btn.dataset.tab)));
+      ["q-domain", "q-style", "q-barrier", "q-role"].forEach(id => document.getElementById(id).addEventListener("change", renderQuiz));
+      ["search", "domain-filter", "tier-filter", "impact-filter", "sort-by"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderExplore);
+        document.getElementById(id).addEventListener("change", renderExplore);
+      });
+      ["cmp-a", "cmp-b"].forEach(id => document.getElementById(id).addEventListener("change", renderCompare));
+      document.getElementById("reset-btn").addEventListener("click", () => {
+        document.getElementById("search").value = "";
+        document.getElementById("domain-filter").value = "all";
+        document.getElementById("tier-filter").value = "all";
+        document.getElementById("impact-filter").value = "all";
+        document.getElementById("sort-by").value = "crs_desc";
+        renderExplore();
+      });
+    }
+
+    window.addEventListener("DOMContentLoaded", init);
+  </script>
+</body>
+</html>

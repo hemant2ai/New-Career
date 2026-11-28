@@ -1,0 +1,3 @@
+# Core scoring, offline career advisor, and web portal use Python's standard library only.
+# Install google-genai only if you run `python career_advisor.py --ai`:
+google-genai>=3.5.0

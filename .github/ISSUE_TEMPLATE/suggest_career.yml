@@ -1,0 +1,39 @@
+name: Suggest a Career or Score Update
+description: Propose a new career or update a Career Resilience Score in careers.csv.
+title: "[Career]: <Career Name>"
+labels: ["career-suggestion"]
+body:
+  - type: input
+    id: career
+    attributes:
+      label: Career Title
+      placeholder: e.g. AI Product Manager, Robotics Technician
+    validations:
+      required: true
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - Tech & AI
+        - Creative & Media
+        - Business & Ops
+        - Finance & Law
+        - Healthcare
+        - Skilled Trades
+    validations:
+      required: true
+  - type: input
+    id: scores
+    attributes:
+      label: Suggested 0–10 Scores (Automation Risk, Income Stability, Barrier, Judgment)
+      placeholder: e.g. 3, 8, 7, 8
+    validations:
+      required: true
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Pivot Paths & Human Edge
+      placeholder: Why is this role resilient or vulnerable, and what adjacent roles make good pivots?
+    validations:
+      required: true
